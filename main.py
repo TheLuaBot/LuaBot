@@ -67,12 +67,13 @@ async def on_ready():
     bot.tree.add_command(invocar.invocar)
     bot.tree.add_command(beijar.beijar)
     bot.tree.add_command(avaliar.avaliar)
+    bot.tree.add_command(ship.ship_lindo)
+    bot.tree.add_command(presentear.presente_legal)
 
     # Comandos de Infos
     bot.tree.add_command(userinfo.userinfo)
     bot.tree.add_command(botinfo.botinfo)
     bot.tree.add_command(perfil.perfil)
-    bot.tree.add_command(galleryofmoon.gofmoon)
 
     # Comandos do Caramelo Automod/Mod
     bot.tree.add_command(lock) # Comando de Trancar o Canal
